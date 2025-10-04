@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Aadrita's Portfolio</title>
+    <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f2f2f2;
+      color: #2e2e2e;
+      line-height: 1.5;
+    }
+
+    
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px;
+      background: #fac2e2a9;
+      position: sticky;
+      top: 0;
+    }
+    nav h1 {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #2e2e2e;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #545454;
+      font-weight: 500;
+    }
+    nav ul li a:hover {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    
+    .main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 90vh;
+      text-align: center;
+      padding: 10px;
+      background: #ffffff;
+    }
+    .main #pfp {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      border: 10px solid #ffd1dc;
+    }
+    .main h2{
+      font-size: 2.5rem;
+      color: #3e3e3e;
+      margin-bottom: 1rem;
+      margin-top: 1rem;
+    }
+    .main p{
+      font-size: 1.2rem;
+      color: #555555;
+      margin-bottom: 2rem;
+    }
+    .main a{
+      text-decoration: none;
+      padding: 1rem 1rem;
+      background: #ffb6c1;
+      color: #2e2e2e;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+    .main a:hover {
+      background-color: #ff8da1;
+      color: #000000;
+      box-shadow: 2px 2px 8px #545454;
+    }
+
+    
+    .about {
+      padding: 50px;
+      background: #f2f2f2;
+      text-align: center;
+    }
+    .about h2 {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      color: #2e2e2e;
+    }
+    .about p {
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: auto;
+      color: #555555;
+    }
+
+
+    .skills {
+      padding: 40px;
+      text-align: center;
+      background: #ffffff;
+    }
+    .skills h2 {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      color: #2e2e2e;
+    }
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .skill {
+      padding: 1rem;
+      background: #ffdce0;
+      border-radius: 12px;
+      color: #2e2e2e;
+      font-weight: 500;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .skill:hover {
+      background: #ffb6c1;
+      color: #000000;
+      transform: translateY(-5px);
+      box-shadow: 2px 2px 8px #545454;
+    }
+
+    
+    .projects {
+      padding: 40px;
+      background: #f2f2f2; 
+      text-align: center;
+    }
+    .projects h2 {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      color: #2e2e2e;
+    }
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .project {
+      background: #ffdce0;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .project:hover {
+      transform: translateY(-10px);
+      background-color: #ffb6c1;
+      box-shadow: 6px 6px 10px 10px rgba(0, 0, 0, 0.1);
+    }
+    .project h3 {
+      color: #2e2e2e;
+      margin-bottom: 0.5rem;
+    }
+    .project p {
+      color: #555555;
+    }
+
+    
+    .contact {
+      padding: 4rem;
+      text-align: center;
+      background: #ffffff;
+    }
+    .contact h2 {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      color: #2e2e2e;
+    }
+    .contact a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 0.8rem 1.5rem;
+      background: #ffb6c1;
+      color: #2e2e2e;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contact a:hover {
+      background: #ff8da1;
+      color: #2e2e2e;
+      box-shadow: 2px 2px 5px 2px #555555;
+    }
+
+
+  
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #f2f2f2;
+      border-top: 2px solid #e0e0e0;
+      font-size: 15px;
+      color: #555555;
+    }
+
+  </style>
+
+</head>
+<body>
+    
+    <nav>
+        <h1>Portfolio</h1>
+        <ul>
+            <li><a href="#main">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    
+    
+     <section class="main" id="main">
+        <img src="pfp.jpg" alt="Aadrita" id="pfp">
+        <h2>Aadrita Chakraborty</h2>
+        <p>
+            An Undergraduate CS Student at Scaler School of Technology
+        </p>
+        <a href="#about">View More</a>
+     </section>
+
+     
+      <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a college freshman from Calcutta. I pursue countless hobbies ranging from cubing, dancing, wall painting to coding. Besides programming, I also take interest in foreign languages. I am always looking forward to experiencing new things and enjoying every bit of it.
+        </p>
+      </section>
+
+
+    
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Java</div>
+      <div class="skill">C#</div>
+    </div>
+  </section>
+
+
+     <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project">
+        <h3>E-cell</h3>
+        <p>A small business of selling items which generated Rs.6600 profit and over Rs.24000 revenue</p>
+      </div>
+      <div class="project">
+        <h3>Cane 2.0</h3>
+      <p>I created an ultrasonic sensor-based device for visually impaired people that vibrates to indicate obstacles, serving as a smart substitute for a cane.</p>      </div>
+      <div class="project">
+        <h3>Notepad</h3>
+        <p>Made a simple notepad editor using Java on BlueJ</p>
+    </div>    
+    </div> 
+  </section>
+
+
+   <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <a href="mailto:aadrita.prachi2008@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/aadrita-chakraborty-88b389365/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Macdrita" target="_blank">GitHub</a>
+   </section>
+
+
+  <footer>
+    © 2025 Aadrita Chakraborty | All Rights Reserved
+  </footer>
+
+</body>
+</html>
